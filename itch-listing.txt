@@ -1,0 +1,21 @@
+Purrcel Post
+
+Short description
+A cat on a bike. Eight wishes in the mail. Move one letter to change two words, then chase down four missing punchlines.
+
+About
+Milo has a satchel full of letters and a problem. Someone’s afraid of the dark. A baker needs a reading buddy. A snow mouse has a sled and nowhere to go.
+
+Take one letter from the pink word and deliver it to the cream word. Both new words must answer the request. Each reply brings a musical stamp and a glimpse of what your kindness set in motion. Watch for a light left on, a song for two and a very special envelope with your name on it.
+
+How to play
+• Tap a pink tile, then a + in the lower row. You can also drag. A miss tells you whether to change the letter, the gap or both.
+• Hint offers a clue, then the letter, then the gap. No timer and no lives to lose.
+• Tap Milo to ring the bike bell. Open your own letter after the eighth delivery. Send a hug back, then play the stamps to revisit each friend’s note.
+• Choose Bonus puns for four five-letter punchlines. Type or tap letters and press Guess. You get four tries each. Green means correct position, gold means move the letter and grey means no unused match. Back returns you to your route.
+• Keyboard on the route — count from the left and press the tile number, then the gap number. The first gap is before the word. Escape puts a letter back, H gives a hint, M toggles sound and Enter advances. On your letter, H sends a hug and Enter opens the album. Play the album with 1–8.
+• Bonus keyboard — A–Z, Backspace, Enter and Escape. Use the sound button to mute.
+
+Credits and AI disclosure
+Created for LightBear Software’s Uplifting Game Jam #10, themed Puns. OpenAI Codex generated the puzzles, dialogue, code, interface, original drawings of Milo, the bicycle and the neighbourhood picnic, animation, music and sound effects. OpenAI ImageGen was used in an earlier prototype. All the artwork in this release is drawn in code. Colour inspiration from Olympic Games by Geex Arts at https://dribbble.com/shots/27663773-Olympic-Games.
+Built with HTML, JavaScript, Canvas 2D and Web Audio. Production and testing tools included Node.js, @napi-rs/canvas, Python, sips and zip.

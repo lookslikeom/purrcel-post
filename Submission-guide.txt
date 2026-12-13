@@ -1,0 +1,22 @@
+PURRCEL POST  /  JAM SUBMISSION GUIDE
+
+1   Discord first
+Join LightBear Software at https://discord.gg/kKWpTdwjXC
+The official jam requires the submitter to reach Level 1 or higher on this server. Complete any welcome and rules prompts. Read the server’s pinned instructions and search for “level 1” and “rank”. The public jam rules do not specify a message count or bot command.
+
+If you need help, ask in the appropriate jam chat.
+
+“Hey! I’m making Purrcel Post for the Puns jam. You move a letter between words to deliver wishes. How do I earn and check Level 1 here before submitting?”
+
+Participate in actual conversations, ask for feedback where allowed and confirm your level through the server’s instructions or a moderator. Joining alone does not confirm eligibility.
+
+2   Create your itch.io game
+Open https://itch.io/game/new and select HTML. Use the text in itch-listing.txt, keeping the disclosure and credits. Add your own author name and any additional contributors. Choose cover.png as cover art. Upload Special-delivery.png, Reply.png and Bonus.png as screenshots. Stamp-album.png and For-you.png show the ending, so keep those private if you want the surprise to land. Phone.png is an optional portrait preview.
+
+Upload only Purrcel-Post.zip as the browser game. Set it to play in the browser. Suggested embed size is 960 × 547 with fullscreen enabled. Enable mobile support if the phone preview works on your device. Save a draft and play it in the embed. Check sound, a delivery and Bonus puns. The game has no remote assets. Reloading starts over.
+
+3   Submit
+Join https://itch.io/jam/uplifting-game-jam-cash-prizes-10 and publish your game within the jam period. Use Submit your project on the jam page and select Purrcel Post. Complete the form and check that your game appears in the jam’s submissions. One submission is allowed per person or team.
+Deadline listed for 14 December 2026 at 11:30 PM India time. Check the live jam countdown before uploading.
+
+The index.html file is both the offline game and editable source. The complete bundle is for your records. Do not upload the complete bundle as the browser game.
